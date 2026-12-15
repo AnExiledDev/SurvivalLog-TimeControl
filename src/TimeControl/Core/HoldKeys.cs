@@ -66,7 +66,7 @@ public readonly record struct HoldStep(HoldKeys State, HoldCommand Command);
 public abstract record HoldKeys
 {
     /// <summary>HoldFastKey's default. Never a key the game binds: a hold key on one of the game's keys does nothing.</summary>
-    public const string DefaultFastKey = "L";
+    public const string DefaultFastKey = "J";
 
     /// <summary>HoldSlowKey's default, under the same rule.</summary>
     public const string DefaultSlowKey = "K";

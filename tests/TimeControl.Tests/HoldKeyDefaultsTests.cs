@@ -6,7 +6,8 @@ namespace TimeControl.Tests;
 
 /// <summary>
 /// A hold key does nothing on a key the game binds to one of its own actions, so a default on a game key ships a
-/// hold key that never works. Game 1.1.22055 bound X to Transplant Vines, which was HoldFastKey's default.
+/// hold key that never works. Game 1.1.22055 bound X to Transplant Vines and 1.1.22650 bound L to Lock Item, and
+/// each was HoldFastKey's default at the time.
 /// </summary>
 public class HoldKeyDefaultsTests
 {

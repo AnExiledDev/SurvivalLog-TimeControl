@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.7
+
+- The game now uses `L` to lock items, so `HoldFastKey` starts on `J` instead. If you already had the mod, your settings still say `L`, and a hold key on one of the game's keys does nothing. Set `HoldFastKey` to `J` or another key the game doesn't use, or move Lock Item to another key in the game's settings.
+- Made for Survival Log 1.1.22650.
+
 ## 0.11.6
 
 - The game now uses `X` to transplant vines, so `HoldFastKey` starts on `L` instead. If you already had the mod, your settings still say `X`, and a hold key on one of the game's keys does nothing. Set `HoldFastKey` to `L` or another key the game doesn't use, or move Transplant Vines to another key in the game's settings.
