@@ -267,7 +267,7 @@ internal static partial class SpeedPatches
 
         try
         {
-            time.ChangeGameSpeed(level);
+            time.ChangeGameSpeed(NightLock.Allowed(level, GameClock.IsNightLocked(time)));
         }
         finally
         {

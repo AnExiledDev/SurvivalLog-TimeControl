@@ -204,7 +204,7 @@ public sealed partial class ClockTicker
     [HideFromIl2Cpp]
     private void KeepCustomSpeedHeld(GameTimeManager time, bool isPaused)
     {
-        if (isPaused || CustomHold.HeldScale(_custom) is not { } held) return;
+        if (isPaused || GameClock.IsNightLocked(time) || CustomHold.HeldScale(_custom) is not { } held) return;
 
         if (Math.Abs(time.BattleTimeScale - held) <= SpeedTolerance || IsFastForwarding(time) || time.IsHoldBoostActive()) return;
 

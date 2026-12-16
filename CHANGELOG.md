@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.8
+
+- Made for Survival Log 1.2.24311.
+- On a Relaxed Night the game allows only normal speed and pause. The mod no longer tries to hold its other speeds then, and a resume after a pause goes back to normal speed instead of leaving the game paused.
+
 ## 0.11.7
 
 - The game now uses `L` to lock items, so `HoldFastKey` starts on `J` instead. If you already had the mod, your settings still say `L`, and a hold key on one of the game's keys does nothing. Set `HoldFastKey` to `J` or another key the game doesn't use, or move Lock Item to another key in the game's settings.

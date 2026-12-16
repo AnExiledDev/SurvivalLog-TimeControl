@@ -41,8 +41,22 @@ internal static class GameClock
             isCountdownOver: countdown?.IsCompleted == true);
     }
 
-    /// <summary>Makes the game run at <paramref name="speed"/> everywhere the game reads its speed.</summary>
-    public static void HoldSpeed(GameTimeManager time, float speed) => TimeScale.Hold(time, speed);
+    /// <summary>
+    /// Makes the game run at <paramref name="speed"/> everywhere the game reads its speed. On a Relaxed Night the
+    /// game holds normal speed, so nothing is held then.
+    /// </summary>
+    public static void HoldSpeed(GameTimeManager time, float speed)
+    {
+        if (IsNightLocked(time)) return;
+
+        TimeScale.Hold(time, speed);
+    }
+
+    /// <summary>
+    /// Whether the game holds normal speed for a Relaxed Night: it sets this from the start of the night until the
+    /// character goes to sleep, and refuses any other speed but pause while it is set.
+    /// </summary>
+    public static bool IsNightLocked(GameTimeManager time) => time._leisureNightFrozen;
 
     /// <summary>
     /// Whether the player's character is sleeping or napping: the game marks the character asleep for the whole of

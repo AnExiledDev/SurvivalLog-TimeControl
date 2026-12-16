@@ -52,6 +52,7 @@ Works in English and Chinese.
 [list]
 [*]On an expedition the exposure alarm keeps sounding while paused. The meter itself stops.[/*]
 [*]The badge can blink out for up to half a second when the game redraws its speed buttons.[/*]
+[*]On a Relaxed Night the game allows only normal speed and pause until you sleep, so the mod's other speeds wait until then.[/*]
 [/list]
 
 [center][img]https://sldb.core-directive.com/img/mods-banner.jpg[/img]
@@ -59,7 +60,7 @@ Works in English and Chinese.
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.1.22650. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24311. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.22.0 or newer. Time Control does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and keeps the speed and pause keys from doing anything while you type in another mod's window.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -138,13 +139,14 @@ Time Control 不会往存档里添加自己的数据，也不会修改游戏文�
 [list]
 [*]外出探索时，暂停期间暴露值的警报声还会继续响，但暴露值本身会停止上涨。[/*]
 [*]游戏重绘速度按钮时，暂停标签可能会消失最多半秒。[/*]
+[*]悠闲夜晚里，游戏在你睡觉前只允许正常速度和暂停，所以本模组的其他速度要等到那时才能用。[/*]
 [/list]
 
 [url=https://www.nexusmods.com/survivallog/mods/73]获取 Mod Manager[/url]，在游戏里设置所有模组。[url=https://sldb.core-directive.com/zh/]打开 Survival Log 维基[/url]，物品、配方、地图一查就有。
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.1.22650。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24311。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.22.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面修改的设置无需重启游戏即可生效，并让你在其他模组的窗口里打字时，速度键和暂停键不起作用。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]

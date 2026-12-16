@@ -480,7 +480,7 @@ public sealed partial class ClockTicker : MonoBehaviour
     [HideFromIl2Cpp]
     private void KeepGearSpeedHeld(GameTimeManager time, bool isPaused, float now)
     {
-        if (isPaused || IsFastForwarding(time) || time.IsHoldBoostActive()) return;
+        if (isPaused || GameClock.IsNightLocked(time) || IsFastForwarding(time) || time.IsHoldBoostActive()) return;
 
         var slow = SpeedPatches.HeldSlowSpeed(time);
 
