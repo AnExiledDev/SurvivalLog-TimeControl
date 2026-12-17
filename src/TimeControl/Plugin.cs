@@ -17,7 +17,7 @@ namespace TimeControl;
 public sealed class Plugin : BasePlugin
 {
     private const string Guid = "com.dev.survivallog.timecontrol";
-    private const string Version = "0.11.8";
+    private const string Version = "0.11.9";
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
     private const int MaxLoggedFailures = 3;
     private const long MaxLogBytes = 1024 * 1024;
@@ -53,10 +53,10 @@ public sealed class Plugin : BasePlugin
                 "The key that pauses the game and, on the next press, brings back the speed you had. Works at home, before the disaster and on expeditions. The game uses Space for camera follow (centering the camera on your character), so while this is Space the mod moves camera follow to CenterCameraKey. A key the game uses for anything else does not pause. None turns it off. Takes effect at the next game start, because the mod moves the game's camera follow key as the game starts.\n" +
                 "暂停游戏的按键，再按一次恢复之前的速度。在安全屋、灾前筹备和外出探索时都有效。游戏原本用 Space（空格键）做镜头跟随，所以这里设为 Space 时，本模组会把镜头跟随改到 CenterCameraKey 设置的键。如果这个键已被游戏用于其他功能，按下不会暂停。设为 None 则关闭。下次启动游戏时生效，因为本模组在游戏启动时调整游戏的镜头跟随键。",
                 null, "ModManager.Restart")).Value;
-        var centerCameraKeyText = Config.Bind("Keys", "CenterCameraKey", "G",
+        var centerCameraKeyText = Config.Bind("Keys", "CenterCameraKey", CenterCameraKey.DefaultKey,
             new ConfigDescription(
-                "The key for camera follow (centering the camera on your character) when PauseToggleKey is Space, which is the game's key for camera follow. By default the game does not use G for anything else. A key you set for camera follow in the game's key settings still wins. None leaves camera follow with no key. Takes effect at the next game start, because the mod moves the game's camera follow key as the game starts.\n" +
-                "当 PauseToggleKey 为 Space 时，镜头跟随（把镜头对准你的角色）改用的按键；Space 原本是游戏的镜头跟随键。游戏默认没有把 G 用在别处。你在游戏「按键」设置里给镜头跟随设的键仍然优先。设为 None 则镜头跟随没有按键。下次启动游戏时生效，因为本模组在游戏启动时调整游戏的镜头跟随键。",
+                "The key for camera follow (centering the camera on your character) when PauseToggleKey is Space, which is the game's key for camera follow. The game does not use Y by default. Don't use G: the game uses G for Tend Garden, and Tend Garden stops working while camera follow is on it. A key you set for camera follow in the game's key settings still wins. None leaves camera follow with no key. Takes effect at the next game start, because the mod moves the game's camera follow key as the game starts.\n" +
+                "当 PauseToggleKey 为 Space 时，镜头跟随（把镜头对准你的角色）改用的按键；Space 原本是游戏的镜头跟随键。游戏默认没有使用 Y 键。不要设为 G：游戏用 G 做「巡园」，镜头跟随占用 G 时「巡园」快捷键会失效。你在游戏「按键」设置里给镜头跟随设的键仍然优先。设为 None 则镜头跟随没有按键。下次启动游戏时生效，因为本模组在游戏启动时调整游戏的镜头跟随键。",
                 null, "ModManager.Restart")).Value;
         var isExpeditionOn = Config.Bind("Expedition", "TimeControlOnExpeditions", true,
             new ConfigDescription(
@@ -92,7 +92,7 @@ public sealed class Plugin : BasePlugin
             SlowGear.ParseSpeeds(slowSpeeds),
             FastGear.ParseMultiples(fastMultiples),
             ParseKey("PauseToggleKey", pauseKeyText, KeyCode.None, "pause toggle off", log.Write),
-            ParseKey("CenterCameraKey", centerCameraKeyText, KeyCode.G, "using G", log.Write),
+            ParseKey("CenterCameraKey", centerCameraKeyText, KeyCode.Y, "using Y", log.Write),
             isSleepFastForwardOn,
             isExpeditionOn.Value);
         var harmony = new Harmony(Guid);

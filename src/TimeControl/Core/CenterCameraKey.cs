@@ -8,6 +8,12 @@ namespace TimeControl.Core;
 /// </summary>
 public static class CenterCameraKey
 {
+    /// <summary>
+    /// CenterCameraKey's default. Never a key the game binds: the game binds G to Tend Garden (PlantPatrol), and Tend
+    /// Garden gives way to any action on its key, so camera follow on G turned Tend Garden's key off.
+    /// </summary>
+    public const string DefaultKey = "Y";
+
     /// <summary>Unity's code for no key; centering the camera on None turns its key off.</summary>
     public const int None = 0;
 

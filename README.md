@@ -21,7 +21,7 @@ Survival Log's slow button only slows the game once you stand idle, the clock ke
 - **Sleep until**: `WakeAtHour` wakes your character from sleep at a time you pick, and `WakeOnAlert` wakes them when an alert pauses the game. Naps are never cut short. If your character slept at least 3 hours, they still get Vim and Vigor when they wake.
 - **Start paused**: `StartPaused` holds the game paused when a save loads.
 - **Clock notes**: at home, the clock shows when your current order will be done and how long until night and the next wave.
-- **A pause key**: `Space` pauses, and pressing it again resumes the speed you had. It works at home, in the countdown before the disaster and on expeditions. The game uses `Space` to center the camera on your character, so the mod moves that to `G`.
+- **A pause key**: `Space` pauses, and pressing it again resumes the speed you had. It works at home, in the countdown before the disaster and on expeditions. The game uses `Space` to center the camera on your character, so the mod moves that to `Y`.
 - **Pausing before the disaster**: the game ignores its speed keys in the countdown before the disaster. The mod makes them work there, so you can pause, slow down and speed up while you prepare. The idle pause works there too.
 - **Time control on expeditions**: the game also ignores its speed keys on an expedition. With this mod the pause key, the game's speed keys, the slow and super speeds and the idle pause all work there. The day clock stands still while you are away and the exposure meter fills on game time, so pausing stops the meter and super speed fills it faster.
 - **Speed buttons before the disaster and on expeditions**: the game shows no speed buttons in the countdown before the disaster or on an expedition. The mod adds its own there, in the game's style: slow, normal, fast, fastest and pause. They work like the game's buttons at home, with the mod's slow and super speeds. In the countdown they sit to the right of the buttons in the bottom left corner. On an expedition they sit where the game's buttons sit at home, and only show when `TimeControlOnExpeditions` is `true`. Set `SpeedButtons` to `false` to hide them.
@@ -30,12 +30,12 @@ Survival Log's slow button only slows the game once you stand idle, the clock ke
 - **Hover highlights while paused**: objects highlight under the mouse while the game is paused or slowed, as they do at normal speed.
 - **A time log**: what the mod did (idle pauses, alert pauses, speed changes, sleep and wake) is written to `BepInEx\time-control.log`.
 
-Time Control adds no data of its own to your save and does not edit game files. It does change how fast game time runs, and that time is saved with your game, so a day played slower or paused is still a normal day to the save. You can remove the mod at any time, and the game goes back to its normal speeds and keys at the next start. If centering the camera is still on `G` after you remove it, set it back in the game's key settings.
+Time Control adds no data of its own to your save and does not edit game files. It does change how fast game time runs, and that time is saved with your game, so a day played slower or paused is still a normal day to the save. You can remove the mod at any time, and the game goes back to its normal speeds and keys at the next start. If centering the camera is not back on `Space` after you remove it, set it back in the game's key settings.
 
 | Key | What it does |
 | --- | --- |
-| `Space` | Pause. Press again to resume the speed you had. Works at home, in the countdown before the disaster and on expeditions. The game uses `Space` for camera follow, so the mod moves that to `G`. Change it with `PauseToggleKey`. |
-| `G` | Camera follow: centers the camera on your character. The game has this on `Space`, so the mod moves it to `G`, which the game does not use by default. Change it with `CenterCameraKey`. |
+| `Space` | Pause. Press again to resume the speed you had. Works at home, in the countdown before the disaster and on expeditions. The game uses `Space` for camera follow, so the mod moves that to `Y`. Change it with `PauseToggleKey`. |
+| `Y` | Camera follow: centers the camera on your character. The game has this on `Space`, so the mod moves it to `Y`, which the game does not use by default. Change it with `CenterCameraKey`. Don't put it on `G`: the game uses `G` for Tend Garden, and Tend Garden stops working while camera follow is on it. |
 | `1`, `2`, `3` | The game's speed keys. Press `3` again at Fastest for super speed. The mod makes them work in the countdown before the disaster and on expeditions, where the game ignores them. |
 | `J` | Hold for the fastest speed. Let go to get your speed back. Change it with `HoldFastKey`. |
 | `Shift` | The game's hold to speed up. Set how fast it runs with `GameHoldKeySpeed` (the game's Fastest by default). |
@@ -99,7 +99,7 @@ Works in English and Chinese. The pause badge and the speed buttons follow the g
 
 ## Requirements
 
-- Survival Log 1.2.24311. A game update can break the mod until it is updated.
+- Survival Log 1.2.24330. A game update can break the mod until it is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.22.0 or newer. Time Control does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and keeps the speed and pause keys from doing anything while you type in another mod's window.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.

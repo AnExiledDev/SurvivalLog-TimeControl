@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.9
+
+- Made for Survival Log 1.2.24330.
+- Camera follow now starts on `Y` instead of `G`. The game uses `G` for Tend Garden, and Tend Garden stopped working while camera follow was on it. If you already had the mod, your settings still say `G`. Set `CenterCameraKey` to `Y` or another key the game doesn't use.
+
 ## 0.11.8
 
 - Made for Survival Log 1.2.24311.

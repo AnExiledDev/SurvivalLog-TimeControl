@@ -1,5 +1,5 @@
 Name: Time Control
-Summary: A real pause and a real slow speed, before the disaster and on expeditions too. Space pauses anywhere, the game pauses itself when you go idle, Alt+Tab or a wave hits, and an optional Wait until button skips to morning. Hold X to fast-forward, set an alarm, and sleep until the hour you pick. You set the extra slow speeds and the super speed above Fastest.
+Summary: A real pause and a real slow speed, before the disaster and on expeditions too. Space pauses anywhere, the game pauses itself when you go idle, Alt+Tab or a wave hits, and an optional Wait until button skips to morning. Hold J to fast-forward, set an alarm, and sleep until the hour you pick. You set the extra slow speeds and the super speed above Fastest.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img][/center]
@@ -34,7 +34,7 @@ The game's slow button only slows once you stand idle, and there is no way to pa
 [size=5]Hotkeys[/size]
 [list]
 [*][b]Space[/b]: pause, press again to resume.[/*]
-[*][b]G[/b]: center the camera on your character (the game has it on Space).[/*]
+[*][b]Y[/b]: center the camera on your character (the game has it on Space).[/*]
 [*][b]1, 2, 3[/b]: the game's speeds. Press 3 again at Fastest for super speed.[/*]
 [*][b]J[/b] (hold): the fastest speed until you let go.[/*]
 [*][b]Shift[/b] (hold): the game's hold to speed up, at the speed you set in GameHoldKeySpeed (Fastest by default).[/*]
@@ -60,7 +60,7 @@ Works in English and Chinese.
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.24311. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24330. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.22.0 or newer. Time Control does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and keeps the speed and pause keys from doing anything while you type in another mod's window.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -76,7 +76,7 @@ Works in English and Chinese.
 [/list]
 
 [size=5]Uninstall[/size]
-Delete [font=Courier New]TimeControl.dll[/font] from the [font=Courier New]BepInEx\plugins[/font] folder. If centering the camera is still on G afterwards, set it back in the game's key settings.
+Delete [font=Courier New]TimeControl.dll[/font] from the [font=Courier New]BepInEx\plugins[/font] folder. If centering the camera is not back on Space afterwards, set it back in the game's key settings.
 
 [size=5]Configuration[/size]
 To change settings, edit [font=Courier New]BepInEx\config\com.dev.survivallog.timecontrol.cfg[/font] while the game is closed, or change them in game on the Mod Manager's Mods screen. Changes there take effect right away, except [font=Courier New]SlowSpeeds[/font], [font=Courier New]FastSpeeds[/font], [font=Courier New]FastForwardSleep[/font], [font=Courier New]PauseToggleKey[/font] and [font=Courier New]CenterCameraKey[/font], which take effect the next time you start the game. Every setting is listed in [url=https://github.com/AnExiledDev/SurvivalLog-TimeControl/blob/main/CONFIG.md]CONFIG.md[/url].
@@ -121,8 +121,8 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-TimeContr
 [size=5]快捷键[/size]
 [list]
 [*][b]Space[/b]：暂停，再按一次继续。[/*]
-[*][b]G[/b]：镜头对准你的角色（原本在 Space 上）。[/*]
-[*][b]1、2、3[/b]：游戏自己的速度。在极速时再按一次 3 进入超高速。[/*]
+[*][b]Y[/b]：镜头对准你的角色（原本在 Space 上）。[/*]
+[*][b]1、2、3[/b]：游戏原有的速度。在极速时再按一次 3 进入超高速。[/*]
 [*][b]J[/b]（按住）：以最快速度运行，松开恢复。[/*]
 [*][b]Shift[/b]（按住）：游戏的「按住加速」，速度在 GameHoldKeySpeed 中设定（默认极速）。[/*]
 [*][b]K[/b]（按住）：以最慢速度运行，松开恢复。[/*]
@@ -146,7 +146,7 @@ Time Control 不会往存档里添加自己的数据，也不会修改游戏文�
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.2.24311。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24330。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.22.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面修改的设置无需重启游戏即可生效，并让你在其他模组的窗口里打字时，速度键和暂停键不起作用。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]
@@ -162,7 +162,7 @@ Time Control 不会往存档里添加自己的数据，也不会修改游戏文�
 [/list]
 
 [size=5]卸载[/size]
-从 [font=Courier New]BepInEx\plugins[/font] 文件夹中删除 [font=Courier New]TimeControl.dll[/font]。如果之后镜头对准角色的按键还在 G 上，请在游戏的按键设置里改回来。
+从 [font=Courier New]BepInEx\plugins[/font] 文件夹中删除 [font=Courier New]TimeControl.dll[/font]。如果之后镜头对准角色的按键没有回到 Space，请在游戏的按键设置里改回来。
 
 [size=5]配置[/size]
 如需修改设置，可以在游戏内 Mod Manager 的「模组」界面修改（改动立即生效，[font=Courier New]SlowSpeeds[/font]、[font=Courier New]FastSpeeds[/font]、[font=Courier New]FastForwardSleep[/font]、[font=Courier New]PauseToggleKey[/font]、[font=Courier New]CenterCameraKey[/font] 在下次启动游戏时生效），也可以在游戏关闭时编辑 [font=Courier New]BepInEx\config\com.dev.survivallog.timecontrol.cfg[/font]。配置文件中每项设置都有中文说明，完整说明见 [url=https://github.com/AnExiledDev/SurvivalLog-TimeControl/blob/main/CONFIG.md]CONFIG.md[/url]（英文）。
