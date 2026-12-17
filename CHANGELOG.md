@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.10
+
+- Made for Survival Log 1.2.24330.
+- Fixed the screen staying black after you complete preparations and the disaster starts. Idle pause could pause the game while it was still loading, and the game only takes the loading screen down while time is running. The mod now waits until the game has finished loading before it pauses anything.
+
 ## 0.11.9
 
 - Made for Survival Log 1.2.24330.

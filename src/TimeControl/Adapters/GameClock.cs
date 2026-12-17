@@ -1,6 +1,7 @@
 using System;
 using ExiledToolkit.Game;
 using GameCore.HotUpdate;
+using GameCore.HotUpdate.Battle;
 using GameCore.HotUpdate.Battle.Logic;
 using TimeControl.Core;
 
@@ -38,8 +39,15 @@ internal static class GameClock
             isCountingDown: countdown != null,
             isFrozen: timer?.TryCast<FrozenTimer>() != null,
             isBeforeDisaster: time.WorldStateType == WorldStateType.PreDisaster,
-            isCountdownOver: countdown?.IsCompleted == true);
+            isCountdownOver: countdown?.IsCompleted == true,
+            isLoading: IsLoading());
     }
+
+    /// <summary>
+    /// Whether the game is still loading the world: it clears BattleMain.IsLoadingFinished as it starts loading one and
+    /// sets it once the loading screen has closed. With no BattleMain to read, the world counts as loaded.
+    /// </summary>
+    private static bool IsLoading() => GameSingleton.Existing<BattleMain>()?.IsLoadingFinished == false;
 
     /// <summary>
     /// Makes the game run at <paramref name="speed"/> everywhere the game reads its speed. On a Relaxed Night the

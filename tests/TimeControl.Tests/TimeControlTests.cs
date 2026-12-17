@@ -497,6 +497,43 @@ public class GameTimerTests
         Assert.Equal(GameTimer.Other, GameTimers.Classify(isCountingUp: false, isCountingDown: false, isFrozen: false, isBeforeDisaster: true));
     }
 
+    /// <summary>
+    /// The game keeps its loading screen up until half a second of game time has passed (BattleMain.StartBattle), so
+    /// a pause made while a world loads leaves the screen black until the player unpauses by hand.
+    /// </summary>
+    [Fact]
+    public void A_world_that_is_still_loading_is_left_at_the_games_pace()
+    {
+        Assert.Equal(GameTimer.Other, GameTimers.Classify(isCountingUp: true, isCountingDown: false, isFrozen: false, isBeforeDisaster: false, isLoading: true));
+        Assert.Equal(GameTimer.Other, GameTimers.Classify(isCountingUp: false, isCountingDown: true, isFrozen: false, isBeforeDisaster: true, isLoading: true));
+        Assert.Equal(GameTimer.Other, GameTimers.Classify(isCountingUp: false, isCountingDown: false, isFrozen: true, isBeforeDisaster: false, isLoading: true));
+        Assert.Equal(GameTimer.DayClock, GameTimers.Classify(isCountingUp: true, isCountingDown: false, isFrozen: false, isBeforeDisaster: false, isLoading: false));
+    }
+
+    [Fact]
+    public void Idle_freeze_does_not_pause_a_world_that_is_still_loading()
+    {
+        var loading = GameTimers.Classify(isCountingUp: true, isCountingDown: false, isFrozen: false, isBeforeDisaster: false, isLoading: true);
+        var seen = new IdleSnapshot(IdlePause.CanFreeze(isIdleFreezeOn: true, loading, isFastForwarding: false), IsBusy: false, IsPaused: false, ElapsedSeconds: 10f, RunningLevel: 1, IsLeavingExpedition: false);
+
+        var first = IdlePause.Next(IdlePause.Start, seen, delaySeconds: 2f);
+        var second = IdlePause.Next(first.State, seen, delaySeconds: 2f);
+
+        Assert.Equal(IdleCommand.Nothing, first.Command);
+        Assert.Equal(IdleCommand.Nothing, second.Command);
+    }
+
+    [Fact]
+    public void An_idle_pause_made_just_before_a_world_loads_is_let_go()
+    {
+        var loading = GameTimers.Classify(isCountingUp: true, isCountingDown: false, isFrozen: false, isBeforeDisaster: false, isLoading: true);
+        var seen = new IdleSnapshot(IdlePause.CanFreeze(isIdleFreezeOn: true, loading, isFastForwarding: false), IsBusy: false, IsPaused: true, ElapsedSeconds: 0.2f, RunningLevel: 1, IsLeavingExpedition: false);
+
+        var step = IdlePause.Next(new IdlePause.Frozen(ResumeLevel: 1), seen, delaySeconds: 2f);
+
+        Assert.Equal(new IdleCommand.Resume(1), step.Command);
+    }
+
     [Fact]
     public void A_frozen_day_clock_is_an_expedition_whenever_it_runs()
     {

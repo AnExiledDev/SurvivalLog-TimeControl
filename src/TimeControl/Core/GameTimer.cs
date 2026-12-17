@@ -31,9 +31,13 @@ public static class GameTimers
     /// The game runs the home day clock as a count up, the prologue as a countdown before the disaster, and gives an
     /// expedition a frozen timer: the day stands still while away and the exposure meter does the counting. The game
     /// seals the countdown as preparations end, and the sealed timer stays until the next world makes a new one.
+    /// A world that is still loading is left alone whatever its timer: the game keeps the loading screen up until half
+    /// a second of game time has passed, so a pause then leaves the screen black.
     /// </summary>
-    public static GameTimer Classify(bool isCountingUp, bool isCountingDown, bool isFrozen, bool isBeforeDisaster, bool isCountdownOver = false)
+    public static GameTimer Classify(bool isCountingUp, bool isCountingDown, bool isFrozen, bool isBeforeDisaster, bool isCountdownOver = false, bool isLoading = false)
     {
+        if (isLoading) return GameTimer.Other;
+
         if (isCountingUp) return GameTimer.DayClock;
 
         if (isFrozen) return GameTimer.Expedition;
