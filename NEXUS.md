@@ -1,5 +1,5 @@
 Name: Time Control
-Summary: A real pause and a real slow speed, before the disaster and on expeditions too. Space pauses anywhere, the game pauses itself when you go idle, Alt+Tab or a wave hits, and an optional Wait until button skips to morning. Hold J to fast-forward, set an alarm, and sleep until the hour you pick. You set the extra slow speeds and the super speed above Fastest.
+Summary: A real pause and a real slow speed, before the disaster and on expeditions too. Space pauses anywhere, the game pauses itself when you go idle, Alt+Tab or a wave hits, and an optional Wait until button skips to morning. Hold J to fast-forward, set an alarm, and sleep until the hour you pick. You set the slow speeds and a super speed above Fastest.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img][/center]
