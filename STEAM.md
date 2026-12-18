@@ -11,8 +11,8 @@ Description (Steam BBCode):
 [*]This is a BepInEx mod. Install BepInEx 6 first with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972]this guide[/url]. The game's mod menu can't load it.[/*]
 [*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.22.0 or later. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] is optional, and lets you change the settings in game.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
-[*]Subscribing doesn't put it in the game, and unsubscribing doesn't take it out. The guide shows how.[/*]
-[*]Made for Survival Log 1.2.24330. A game update can break it until the mod is updated.[/*]
+[*]With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later, subscribing installs this mod and unsubscribing removes it. Without it, you install it by hand, and the guide shows how.[/*]
+[*]Made for Survival Log 1.2.24510. A game update can break it until the mod is updated.[/*]
 [/list]
 
 The game's slow button only slows once you stand idle, and there is no way to pause before the disaster or on an expedition. Time Control gives you slower speeds, a faster speed, and a pause that waits while your character has nothing to do.
@@ -43,8 +43,8 @@ For bugs, send BepInEx\LogOutput.log and BepInEx\time-control.log.
 [*]这是一个 BepInEx 模组。请先按[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972]这篇教程[/url]安装 BepInEx 6。游戏的模组菜单无法加载它。[/*]
 [*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.22.0 或更高版本。[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 可选，装了可以在游戏里修改设置。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
-[*]订阅不会把它装进游戏，取消订阅也不会移除它。教程里有做法。[/*]
-[*]适用于 Survival Log 1.2.24330。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]游戏里装了 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本时，订阅会自动安装本模组，取消订阅会自动移除。没装的话需要手动安装，教程里有做法。[/*]
+[*]适用于 Survival Log 1.2.24510。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [/list]
 
 游戏的慢速按钮只有在角色空闲时才会变慢，而且在灾前筹备和外出探索时都没法暂停。Time Control 提供更慢的速度、更快的速度，以及在角色无事可做时自动等待的暂停。
