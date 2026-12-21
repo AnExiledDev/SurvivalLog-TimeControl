@@ -15,6 +15,7 @@
   <ItemGroup>
     <Compile Include="..\..\src\TimeControl\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
     <Compile Include="$(ToolkitSrc)\Core\Phrase.cs" Link="Toolkit\Phrase.cs" />
+    <Compile Include="$(ToolkitSrc)\Core\TextsCheck.cs" Link="Toolkit\TextsCheck.cs" />
   </ItemGroup>
 
   <!-- The page scripts run in Jint against a fake of the game's web UI. -->
