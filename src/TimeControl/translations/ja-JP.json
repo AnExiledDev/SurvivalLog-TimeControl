@@ -1,0 +1,479 @@
+{
+  "format": 1,
+  "language": "ja-JP",
+  "name": "日本語",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "TimeControl.KeysTexts.OrderDoneAt": {
+      "en": "Current order done at",
+      "zh": "当前行为完成于",
+      "text": "現在の行動の完了予定"
+    },
+    "TimeControl.KeysTexts.NightIn": {
+      "en": "Night in",
+      "zh": "距入夜",
+      "text": "夜まで"
+    },
+    "TimeControl.KeysTexts.WaveIn": {
+      "en": "Wave in",
+      "zh": "距尸潮",
+      "text": "ウェーブまで"
+    },
+    "TimeControl.KeysTexts.Hours": {
+      "en": "h",
+      "zh": "小时",
+      "text": "時間"
+    },
+    "TimeControl.KeysTexts.Minutes": {
+      "en": "m",
+      "zh": "分钟",
+      "text": "分"
+    },
+    "TimeControl.Texts.PausedIdle": {
+      "en": "Paused: idle",
+      "zh": "已暂停：空闲",
+      "text": "一時停止：行動なし"
+    },
+    "TimeControl.Texts.Paused": {
+      "en": "Paused",
+      "zh": "已暂停",
+      "text": "一時停止中"
+    },
+    "TimeControl.Texts.PausedWave": {
+      "en": "Paused: wave",
+      "zh": "已暂停：尸潮",
+      "text": "一時停止：ウェーブ"
+    },
+    "TimeControl.Texts.PausedEmergency": {
+      "en": "Paused: emergency",
+      "zh": "已暂停：危机事件",
+      "text": "一時停止：危機"
+    },
+    "TimeControl.Texts.PausedDroneBack": {
+      "en": "Paused: drone back",
+      "zh": "已暂停：无人机归来",
+      "text": "一時停止：ドローン帰還"
+    },
+    "TimeControl.Texts.PausedQueueEmpty": {
+      "en": "Paused: queue empty",
+      "zh": "已暂停：队列已空",
+      "text": "一時停止：キューが空"
+    },
+    "TimeControl.Texts.PausedHouseHit": {
+      "en": "Paused: house attacked",
+      "zh": "已暂停：房屋遭攻击",
+      "text": "一時停止：家に攻撃"
+    },
+    "TimeControl.Texts.PausedTrapHit": {
+      "en": "Paused: trap attacked",
+      "zh": "已暂停：陷阱遭攻击",
+      "text": "一時停止：罠に攻撃"
+    },
+    "TimeControl.Texts.PausedPowerOut": {
+      "en": "Paused: power out",
+      "zh": "已暂停：停电",
+      "text": "一時停止：停電"
+    },
+    "TimeControl.Texts.PausedLowSatiety": {
+      "en": "Paused: low satiety",
+      "zh": "已暂停：饱腹偏低",
+      "text": "一時停止：満腹度低下"
+    },
+    "TimeControl.Texts.PausedLowMorale": {
+      "en": "Paused: low morale",
+      "zh": "已暂停：心态偏低",
+      "text": "一時停止：士気低下"
+    },
+    "TimeControl.Texts.PausedLowStamina": {
+      "en": "Paused: low stamina",
+      "zh": "已暂停：精力偏低",
+      "text": "一時停止：スタミナ低下"
+    },
+    "TimeControl.Texts.PausedLowHealth": {
+      "en": "Paused: low fitness",
+      "zh": "已暂停：健康偏低",
+      "text": "一時停止：健康低下"
+    },
+    "TimeControl.Texts.PausedLowVitality": {
+      "en": "Paused: low life",
+      "zh": "已暂停：生命偏低",
+      "text": "一時停止：ライフ低下"
+    },
+    "TimeControl.Texts.PausedSick": {
+      "en": "Paused: sick",
+      "zh": "已暂停：生病",
+      "text": "一時停止：病気"
+    },
+    "TimeControl.Texts.PausedPhoneMessage": {
+      "en": "Paused: new message",
+      "zh": "已暂停：新短信",
+      "text": "一時停止：新着メッセージ"
+    },
+    "TimeControl.Texts.PausedTradeMessage": {
+      "en": "Paused: trade message",
+      "zh": "已暂停：交易短信",
+      "text": "一時停止：取引メッセージ"
+    },
+    "TimeControl.Texts.PausedPlantRipe": {
+      "en": "Paused: crop ripe",
+      "zh": "已暂停：作物成熟",
+      "text": "一時停止：作物が収穫可能"
+    },
+    "TimeControl.Texts.PausedDusk": {
+      "en": "Paused: evening",
+      "zh": "已暂停：晚上",
+      "text": "一時停止：夕方"
+    },
+    "TimeControl.Texts.PausedDawn": {
+      "en": "Paused: morning",
+      "zh": "已暂停：清晨",
+      "text": "一時停止：朝"
+    },
+    "TimeControl.Texts.PausedInBackground": {
+      "en": "Paused: in background",
+      "zh": "已暂停：游戏在后台",
+      "text": "一時停止：バックグラウンド"
+    },
+    "TimeControl.Texts.PausedMenuOpen": {
+      "en": "Paused: menu open",
+      "zh": "已暂停：界面已打开",
+      "text": "一時停止：メニュー表示中"
+    },
+    "TimeControl.Texts.SpeedSlow": {
+      "en": "Slow",
+      "zh": "慢速",
+      "text": "低速"
+    },
+    "TimeControl.Texts.SpeedNormal": {
+      "en": "Normal",
+      "zh": "正常速度",
+      "text": "通常"
+    },
+    "TimeControl.Texts.SpeedFast": {
+      "en": "Fast",
+      "zh": "快速",
+      "text": "高速"
+    },
+    "TimeControl.Texts.SpeedFastest": {
+      "en": "Fastest",
+      "zh": "极速",
+      "text": "最速"
+    },
+    "TimeControl.Texts.SpeedPause": {
+      "en": "Pause",
+      "zh": "暂停",
+      "text": "一時停止"
+    },
+    "TimeControl.WaitTexts.WaitButton": {
+      "en": "Wait until",
+      "zh": "等到",
+      "text": "待つ"
+    },
+    "TimeControl.WaitTexts.AlarmIn": {
+      "en": "Pause in",
+      "zh": "定时暂停",
+      "text": "一時停止まで"
+    },
+    "TimeControl.WaitTexts.Morning": {
+      "en": "Morning",
+      "zh": "早晨",
+      "text": "朝"
+    },
+    "TimeControl.WaitTexts.BrewDone": {
+      "en": "Brew done",
+      "zh": "酿造完成",
+      "text": "醸造完了"
+    },
+    "TimeControl.WaitTexts.QueueDone": {
+      "en": "Queue done",
+      "zh": "队列完成",
+      "text": "キュー完了"
+    },
+    "TimeControl.WaitTexts.Waiting": {
+      "en": "Waiting: ",
+      "zh": "等待中：",
+      "text": "待機中: "
+    },
+    "TimeControl.WaitTexts.AlarmAt": {
+      "en": "Pause at ",
+      "zh": "暂停于 ",
+      "text": "一時停止 "
+    },
+    "TimeControl.WaitTexts.Alarm": {
+      "en": "Alarm ",
+      "zh": "闹钟 ",
+      "text": "アラーム "
+    },
+    "TimeControl.WaitTexts.Cancel": {
+      "en": "Cancel",
+      "zh": "取消",
+      "text": "キャンセル"
+    },
+    "TimeControl.about.Name": {
+      "en": "Time Control",
+      "zh": "时间控制",
+      "text": "Time Control"
+    },
+    "TimeControl.about.Description": {
+      "en": "Slower speeds, a super speed and a pause key that also works before the disaster and on expeditions. The game pauses itself when your character goes idle, a wave or an emergency starts, or your character wakes up, and sleep runs fast. There are also hold keys, an alarm clock, a Wait until button and more alerts that can pause the game.",
+      "zh": "更慢的速度、超高速，以及在灾前筹备和外出探索时也能用的暂停键。角色空闲、尸潮或危机事件开始、角色醒来时，游戏会自动暂停，睡觉也会快进。另有按住加速或减速键、闹钟、「等到」按钮，以及更多可以让游戏暂停的事件。",
+      "text": "より遅い速度、超高速、そして災害前や探索中でも使える一時停止キーを追加します。キャラクターの行動がなくなった時、ウェーブや危機が始まった時、キャラクターが目を覚ました時に、ゲームが自動で一時停止します。睡眠中は時間が速く進みます。押している間だけ速度を変えるキー、アラーム、「待つ」ボタン、ゲームを一時停止できるその他の通知もあります。"
+    },
+    "TimeControl.config.Alarm.AlarmTime": {
+      "en": "A time of day on a 24-hour clock, such as 7 or 21:30, at which the game pauses once, at home and before the disaster. The pause key (Space by default) carries on at the speed you had. It stays quiet while your character sleeps and rings once they wake. Leave it empty for no alarm. With WaitButton on, the Wait until button beside the speed buttons can also set a one-time alarm a few hours ahead.",
+      "zh": "一天中的某个时间（24 小时制），例如 7 或 21:30，到这个时间游戏会暂停一次，在安全屋和灾前筹备时都有效。按暂停键（默认 Space）会以原来的速度继续。角色睡觉时不会响，醒来后才响。留空则不设闹钟。开启 WaitButton 后，速度按钮旁的「等到」按钮也可以设一个几小时后响一次的闹钟。",
+      "text": "ゲームを1回一時停止する時刻です。7や21:30のように24時間表記で書きます。家と災害前に動作します。一時停止キー(デフォルトはSpace)を押すと、元の速度で再開します。キャラクターが眠っている間は鳴らず、起きてから鳴ります。空欄ならアラームはありません。WaitButtonがオンなら、速度ボタンの横の「待つ」ボタンで、数時間後に1回だけ鳴るアラームも設定できます。"
+    },
+    "TimeControl.config.Alarm.AlarmDaily": {
+      "en": "Pause at the AlarmTime every day. Off pauses only once, and again only after AlarmTime changes or the game restarts.",
+      "zh": "每天都在 AlarmTime 的时间暂停。关闭则只暂停一次，修改 AlarmTime 或重新启动游戏后才会再次暂停。",
+      "text": "毎日AlarmTimeの時刻に一時停止します。オフなら1回だけ一時停止し、次に一時停止するのはAlarmTimeを変えるかゲームを起動し直した後です。"
+    },
+    "TimeControl.config.Alerts.PauseOnWave": {
+      "en": "Pause the game once when a zombie wave starts. Pick a speed or press the pause key (Space by default) to carry on. The same wave does not pause the game again.",
+      "zh": "尸潮开始时暂停游戏一次。选一个速度或按暂停键（默认 Space）继续。同一波尸潮不会再暂停。",
+      "text": "ゾンビウェーブが始まると、ゲームを1回一時停止します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。同じウェーブで再び一時停止することはありません。"
+    },
+    "TimeControl.config.Alerts.PauseOnEmergency": {
+      "en": "Pause the game once when an emergency starts. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "危机事件开始时暂停游戏一次。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "危機が始まると、ゲームを1回一時停止します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.PauseOnDroneArrival": {
+      "en": "Pause the game once when a trade drone comes home from a trip. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "交易无人机出行归来时暂停游戏一次。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "取引ドローンが家に戻ると、ゲームを1回一時停止します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.OnQueueEmpty": {
+      "en": "What happens when your character finishes the last order in their queue. Off does nothing. Slow drops the game to QueueEmptySlowSpeed if it runs faster, and brings your speed back on your next order unless you change the speed yourself in between. Pause pauses the game once. Unlike IdleFreeze, it pauses right away and stays paused until you pick a speed or press the pause key (Space by default).",
+      "zh": "角色做完队列里最后一个指令时怎么做。Off 不做任何事。Slow 在游戏比 QueueEmptySlowSpeed 快时降到这个速度，你下达下一个指令时恢复原来的速度，除非期间你自己改了速度。Pause 暂停游戏一次。与 IdleFreeze 不同，它会立刻暂停，并一直停着，直到你选一个速度或按暂停键（默认 Space）。",
+      "text": "キャラクターがキューの最後の行動を終えた時の動作です。Offは何もしません。Slowは、ゲームがQueueEmptySlowSpeedより速ければその速度まで落とし、次の行動を指示すると元の速度に戻します。その間に自分で速度を変えた場合は戻しません。Pauseはゲームを1回一時停止します。IdleFreezeと違ってすぐに一時停止し、速度を選ぶか一時停止キー(デフォルトはSpace)を押すまで止まったままです。"
+    },
+    "TimeControl.config.Alerts.QueueEmptySlowSpeed": {
+      "en": "The speed OnQueueEmpty = Slow drops the game to: Slow (the slow speed you last used), Normal or Fast. If the game already runs at this speed or slower, nothing changes.",
+      "zh": "OnQueueEmpty 为 Slow 时降到的速度：Slow 为慢速（你上次用的慢速），Normal 为正常速度，Fast 为快速。如果游戏已经是这个速度或更慢，就不会改变。",
+      "text": "OnQueueEmpty = Slowの時に落とす速度です。Slow(最後に使った低速)、Normal(通常)、Fast(高速)から選びます。ゲームがすでにこの速度かそれより遅ければ、何も変わりません。"
+    },
+    "TimeControl.config.Alerts.PauseOnHouseHit": {
+      "en": "Pause the game once when zombies first damage the house, a door or a window during a wave. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "尸潮中丧尸第一次破坏房屋、门或窗户时暂停游戏一次。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "ウェーブ中にゾンビが家、ドア、窓を初めて傷つけると、ゲームを1回一時停止します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.PauseOnTrapHit": {
+      "en": "Pause the game once when zombies first damage a trap during a wave. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "尸潮中丧尸第一次破坏陷阱时暂停游戏一次。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "ウェーブ中にゾンビが罠を初めて傷つけると、ゲームを1回一時停止します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.PauseOnPowerOut": {
+      "en": "Pause the game once when the power goes out. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "停电时暂停游戏一次。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "停電すると、ゲームを1回一時停止します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.PauseOnLowNeed": {
+      "en": "Pause the game once when your character's satiety, morale, stamina, fitness or life falls to LowNeedPercent of its maximum or below. It pauses again for the same need only after it has risen a little above that. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "角色的饱腹、心态、精力、健康或生命降到最大值的 LowNeedPercent 或以下时暂停游戏一次。同一项要先回升到稍高于这个值，才会再次暂停。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "キャラクターの満腹度、士気、スタミナ、健康、ライフのどれかが最大値のLowNeedPercent以下に下がると、ゲームを1回一時停止します。同じ項目で再び一時停止するのは、その値より少し上まで回復した後です。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.LowNeedPercent": {
+      "en": "How low a need has to fall, in percent of its maximum, for PauseOnLowNeed to pause the game. From 1 to 90.",
+      "zh": "需求降到最大值的百分之几时，PauseOnLowNeed 会暂停游戏。范围 1 到 90。",
+      "text": "各項目が最大値の何パーセントまで下がったら、PauseOnLowNeedがゲームを一時停止するかを決めます。1から90まで。"
+    },
+    "TimeControl.config.Alerts.PauseOnSick": {
+      "en": "Pause the game once when your character falls ill. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "角色生病时暂停游戏一次。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "キャラクターが病気になると、ゲームを1回一時停止します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.PauseOnPhoneMessage": {
+      "en": "Pause the game once when a new text message arrives on the phone. Trade messages have their own setting, PauseOnTradeMessage. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "手机收到新短信时暂停游戏一次。交易短信由 PauseOnTradeMessage 单独设置。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "スマホに新しいメッセージが届くと、ゲームを1回一時停止します。取引メッセージはPauseOnTradeMessageで別に設定します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.PauseOnTradeMessage": {
+      "en": "Pause the game once when a new trade message arrives on the phone. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "手机收到新的交易短信时暂停游戏一次。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "スマホに新しい取引メッセージが届くと、ゲームを1回一時停止します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.PauseOnCropRipe": {
+      "en": "Pause the game once when a crop is ready to harvest. If several crops ripen at once, it pauses only once. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "作物成熟可以收获时暂停游戏一次。几株作物同时成熟时只暂停一次。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "作物が収穫できるようになると、ゲームを1回一時停止します。複数の作物が同時に実っても、一時停止は1回だけです。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.PauseOnDusk": {
+      "en": "Pause the game once when evening comes, at 19:00 game time. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "游戏时间到晚上 19:00 时暂停游戏一次。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "ゲーム内時間で夕方の19:00になると、ゲームを1回一時停止します。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.PauseOnDawn": {
+      "en": "Pause the game once when morning comes, at 7:00 game time. Sleeping through it does not pause the game. Pick a speed or press the pause key (Space by default) to carry on.",
+      "zh": "游戏时间到清晨 7:00 时暂停游戏一次。睡觉时经过这个时间不会暂停。选一个速度或按暂停键（默认 Space）继续。",
+      "text": "ゲーム内時間で朝の7:00になると、ゲームを1回一時停止します。眠っている間にこの時刻を過ぎても一時停止しません。速度を選ぶか、一時停止キー(デフォルトはSpace)を押すと再開します。"
+    },
+    "TimeControl.config.Alerts.DangerPausesWhileHolding": {
+      "en": "While you hold the game's hold-to-speed-up key (Shift by default), danger alerts still pause the game: a zombie wave starting, an emergency, zombies damaging the house or a trap, and low life. Each one still needs its own setting switched on. Set this to false and no alert pauses the game while the key is held. Other alerts never pause it while the key is held.",
+      "zh": "按住游戏的「按住加速」键（默认 Shift）时，危险提醒仍会暂停游戏：尸潮开始、危机事件、丧尸破坏房屋或陷阱、生命过低。每一项仍需打开各自的设置。设为 false 时，按住这个键期间任何提醒都不会暂停游戏。其他提醒在按住期间从不暂停游戏。",
+      "text": "押している間だけゲームが速くなるゲーム側の加速キー(デフォルトはShift)を押していても、危険の通知ではゲームが一時停止します。対象は、ゾンビウェーブの開始、危機、ゾンビによる家や罠への攻撃、ライフの低下です。それぞれの設定もオンにしておく必要があります。falseにすると、キーを押している間はどの通知でも一時停止しません。その他の通知は、キーを押している間は一時停止しません。"
+    },
+    "TimeControl.config.Clock.IdleFreeze": {
+      "en": "Pause the game while your character is idle with nothing queued, and resume it on your next order. Works at home, before the disaster and on expeditions. Pick a speed or press the pause key (Space by default) while it is paused to let time run until your next order.",
+      "zh": "角色空闲、没有待执行的指令时暂停游戏，你下达下一个指令时自动恢复。在安全屋、灾前筹备和外出探索时都有效。暂停时选一个速度或按暂停键（默认 Space），时间会一直走到你下达下一个指令。",
+      "text": "キャラクターの行動がなく、キューも空の間、ゲームを一時停止し、次の行動を指示すると再開します。家、災害前、探索中のどれでも動作します。停止中に速度を選ぶか一時停止キー(デフォルトはSpace)を押すと、次の行動を指示するまで時間が進みます。"
+    },
+    "TimeControl.config.Clock.IdleFreezeDelaySeconds": {
+      "en": "How many real seconds your character stands idle before the game pauses, so a short gap between two orders does not pause it. 0 pauses as soon as nothing is queued.",
+      "zh": "角色空闲多少秒（现实时间）后才暂停游戏，这样两个指令之间的短暂空档不会触发暂停。设为 0 则一没有待执行的指令就立刻暂停。",
+      "text": "キャラクターの行動がなくなってから、現実時間で何秒たったらゲームを一時停止するかを決めます。行動と行動の間の短い空きでは一時停止しないようにするためのものです。0なら、キューが空になるとすぐに一時停止します。"
+    },
+    "TimeControl.config.Clock.PauseOnFocusLoss": {
+      "en": "Pause the game when its window goes to the background, for example after Alt+Tab, and bring back your speed when you switch back. If you change the speed yourself in the meantime, your choice is kept. Works at home, before the disaster, on expeditions (with TimeControlOnExpeditions on) and during sleep fast-forward. While another player is in the same game with you, for example through Multiplayer, this setting is ignored so the game keeps running for them.",
+      "zh": "游戏窗口切到后台时（例如按 Alt+Tab 后）暂停游戏，切回来时恢复原来的速度。如果期间你自己改了速度，则保留你的选择。在安全屋、灾前筹备、外出探索（需开启 TimeControlOnExpeditions）和睡眠快进时都有效。有其他玩家和你在同一局游戏中时（例如通过 Multiplayer 联机），此设置会被忽略，让游戏为他们继续运行。",
+      "text": "Alt+Tabを押した後など、ゲームのウィンドウがバックグラウンドに回るとゲームを一時停止し、戻ると元の速度に戻します。その間に自分で速度を変えた場合は、その速度のままになります。家、災害前、探索中(TimeControlOnExpeditionsがオンの時)、睡眠の早送り中に動作します。Multiplayerなどで他のプレイヤーが同じゲームにいる間は、その人のゲームが止まらないように、この設定は無視されます。"
+    },
+    "TimeControl.config.Clock.PauseInBag": {
+      "en": "Pause the game while your bag is open, and bring back your speed when you close it. Giving an order while it is open, such as a craft, runs the game until the order is done, then it pauses again. Starting a machine from the menu, such as cooking on a stove, runs the game until you close the menu. If you change the speed yourself while it is open, your choice is kept.",
+      "zh": "打开背包时暂停游戏，关闭时恢复原来的速度。打开期间下达指令（例如制作）会让游戏运行到指令完成，然后再次暂停。在其中启动设备（例如开始烹饪）会让游戏一直运行到你关闭界面。如果打开期间你自己改了速度，则保留你的选择。",
+      "text": "バッグを開いている間ゲームを一時停止し、閉じると元の速度に戻します。開いている間に製作などの行動を指示すると、その行動が終わるまでゲームが進み、終わるとまた一時停止します。コンロで料理を始めるなど、メニューから機械を動かすと、メニューを閉じるまでゲームが進みます。開いている間に自分で速度を変えた場合は、その速度のままになります。"
+    },
+    "TimeControl.config.Clock.PauseAtWorkbench": {
+      "en": "Pause the game while the workbench window is open, and bring back your speed when you close it. Giving an order while it is open, such as a craft, runs the game until the order is done, then it pauses again. Starting a machine from the menu, such as cooking on a stove, runs the game until you close the menu. If you change the speed yourself while it is open, your choice is kept.",
+      "zh": "打开工作台界面时暂停游戏，关闭时恢复原来的速度。打开期间下达指令（例如制作）会让游戏运行到指令完成，然后再次暂停。在其中启动设备（例如开始烹饪）会让游戏一直运行到你关闭界面。如果打开期间你自己改了速度，则保留你的选择。",
+      "text": "作業台の画面を開いている間ゲームを一時停止し、閉じると元の速度に戻します。開いている間に製作などの行動を指示すると、その行動が終わるまでゲームが進み、終わるとまた一時停止します。コンロで料理を始めるなど、メニューから機械を動かすと、メニューを閉じるまでゲームが進みます。開いている間に自分で速度を変えた場合は、その速度のままになります。"
+    },
+    "TimeControl.config.Clock.PauseInPhone": {
+      "en": "Pause the game while the phone is open, and bring back your speed when you close it. Giving an order while it is open, such as a craft, runs the game until the order is done, then it pauses again. Starting a machine from the menu, such as cooking on a stove, runs the game until you close the menu. If you change the speed yourself while it is open, your choice is kept.",
+      "zh": "打开手机时暂停游戏，关闭时恢复原来的速度。打开期间下达指令（例如制作）会让游戏运行到指令完成，然后再次暂停。在其中启动设备（例如开始烹饪）会让游戏一直运行到你关闭界面。如果打开期间你自己改了速度，则保留你的选择。",
+      "text": "スマホを開いている間ゲームを一時停止し、閉じると元の速度に戻します。開いている間に製作などの行動を指示すると、その行動が終わるまでゲームが進み、終わるとまた一時停止します。コンロで料理を始めるなど、メニューから機械を動かすと、メニューを閉じるまでゲームが進みます。開いている間に自分で速度を変えた場合は、その速度のままになります。"
+    },
+    "TimeControl.config.Clock.PauseInTrade": {
+      "en": "Pause the game while the trade window is open, and bring back your speed when you close it. Giving an order while it is open, such as a craft, runs the game until the order is done, then it pauses again. Starting a machine from the menu, such as cooking on a stove, runs the game until you close the menu. If you change the speed yourself while it is open, your choice is kept.",
+      "zh": "打开交易界面时暂停游戏，关闭时恢复原来的速度。打开期间下达指令（例如制作）会让游戏运行到指令完成，然后再次暂停。在其中启动设备（例如开始烹饪）会让游戏一直运行到你关闭界面。如果打开期间你自己改了速度，则保留你的选择。",
+      "text": "取引画面を開いている間ゲームを一時停止し、閉じると元の速度に戻します。開いている間に製作などの行動を指示すると、その行動が終わるまでゲームが進み、終わるとまた一時停止します。コンロで料理を始めるなど、メニューから機械を動かすと、メニューを閉じるまでゲームが進みます。開いている間に自分で速度を変えた場合は、その速度のままになります。"
+    },
+    "TimeControl.config.Clock.PauseInOtherMenus": {
+      "en": "Pause the game while any other menu for something you use is open, such as cooking, a brewing barrel, a heater, a machine, a shop, the drones, the codex or the map, and bring back your speed when you close it. Giving an order while it is open, such as a craft, runs the game until the order is done, then it pauses again. Starting a machine from the menu, such as cooking on a stove, runs the game until you close the menu. If you change the speed yourself while it is open, your choice is kept.",
+      "zh": "打开其他使用类界面（烹饪、酿酒桶、电暖器、各种设备、商店、无人机、图鉴、地图等）时暂停游戏，关闭时恢复原来的速度。打开期间下达指令（例如制作）会让游戏运行到指令完成，然后再次暂停。在其中启动设备（例如开始烹饪）会让游戏一直运行到你关闭界面。如果打开期间你自己改了速度，则保留你的选择。",
+      "text": "料理、醸造樽、ヒーター、機械、ショップ、ドローン、図鑑、地図など、使うもののその他のメニューを開いている間ゲームを一時停止し、閉じると元の速度に戻します。開いている間に製作などの行動を指示すると、その行動が終わるまでゲームが進み、終わるとまた一時停止します。コンロで料理を始めるなど、メニューから機械を動かすと、メニューを閉じるまでゲームが進みます。開いている間に自分で速度を変えた場合は、その速度のままになります。"
+    },
+    "TimeControl.config.Clock.StartPaused": {
+      "en": "Start paused when a save is loaded or a new game begins, at home and before the disaster. The pause key (Space by default) starts time at the speed the game would have run at. A guided start or a story scene is left running.",
+      "zh": "读取存档或开始新游戏时，以暂停状态开始，在安全屋和灾前筹备时都有效。按暂停键（默认 Space）会以游戏原本的速度开始。引导开局和剧情场景不受影响。",
+      "text": "セーブデータを読み込んだ時や新しいゲームを始めた時に、一時停止した状態で始めます。家と災害前に動作します。一時停止キー(デフォルトはSpace)を押すと、ゲームが本来進むはずだった速度で時間が動き出します。ガイド付きの開始やストーリーの場面は止めません。"
+    },
+    "TimeControl.config.Display.IdleBadge": {
+      "en": "Show a small \"Paused: idle\" badge next to the speed buttons while the idle pause holds the game. It goes away as soon as time runs again.",
+      "zh": "空闲暂停期间，在速度按钮旁显示一个小标记「已暂停：空闲」。时间重新走动后立刻消失。",
+      "text": "行動がないためにゲームが一時停止している間、速度ボタンの横に小さな「一時停止：行動なし」の表示を出します。時間が再び進むとすぐに消えます。"
+    },
+    "TimeControl.config.Display.PauseKeyBadge": {
+      "en": "Show a small \"Paused\" badge next to the speed buttons while a pause you made with a key holds the game: the pause key anywhere, or the game's pause key (4 by default) before the disaster and on expeditions. It goes away as soon as time runs again.",
+      "zh": "你用按键暂停游戏时，在速度按钮旁显示一个小标记「已暂停」：任何地方按暂停键，或在灾前筹备和外出探索时按游戏的暂停键（默认 4）。时间重新走动后立刻消失。",
+      "text": "キーでゲームを一時停止している間、速度ボタンの横に小さな「一時停止中」の表示を出します。一時停止キーならどこでも、ゲームの一時停止キー(デフォルトは4)なら災害前と探索中が対象です。時間が再び進むとすぐに消えます。"
+    },
+    "TimeControl.config.Display.AlertBadge": {
+      "en": "Show a small badge naming the alert, such as \"Paused: wave\", next to the speed buttons while an alert pause holds the game. It goes away as soon as time runs again.",
+      "zh": "因尸潮、危机等事件暂停时，在速度按钮旁显示一个写明原因的小标记，例如「已暂停：尸潮」。时间重新走动后立刻消失。",
+      "text": "通知でゲームが一時停止している間、速度ボタンの横に「一時停止：ウェーブ」のように通知の名前を書いた小さな表示を出します。時間が再び進むとすぐに消えます。"
+    },
+    "TimeControl.config.Display.SpeedButtons": {
+      "en": "Show speed buttons (slow, normal, fast, fastest and pause) before the disaster and on expeditions, where the game has none. They work like the game's buttons at home, using your SlowSpeeds and FastSpeeds. On expeditions they only show when TimeControlOnExpeditions is on.",
+      "zh": "在灾前筹备和外出探索时显示速度按钮（慢速、正常速度、快速、极速、暂停），游戏在这些时候没有这些按钮。用法和安全屋里原本的按钮一样，并使用你的 SlowSpeeds 和 FastSpeeds。外出探索时只有开启 TimeControlOnExpeditions 才会显示。",
+      "text": "ゲームに速度ボタンがない災害前と探索中に、速度ボタン(低速、通常、高速、最速、一時停止)を表示します。家にあるゲームのボタンと同じように動き、SlowSpeedsとFastSpeedsを使います。探索中は、TimeControlOnExpeditionsがオンの時だけ表示されます。"
+    },
+    "TimeControl.config.Display.PauseOverlayOpacity": {
+      "en": "How visible the game's paused banner across the lower middle of the screen is, from 0 (hidden) to 1 (as the game draws it). Below 1, it's also hidden while any menu is open, such as the bag, a storage rack, the workbench, the shop, the phone or the settings, so it doesn't cover what you're using. Clicks always pass through the banner.",
+      "zh": "游戏的暂停横条（横跨屏幕中下方）有多明显，0 为隐藏，1 为游戏原样。小于 1 时，打开任何菜单期间（例如背包、置物架、工作台、商店、手机或设置）横条也会隐藏，不会挡住你正在用的界面。点击总是会穿过横条。",
+      "text": "画面の中央下を横切るゲームの一時停止の帯を、どのくらいはっきり表示するかを決めます。0(非表示)から1(ゲームのまま)まで。1より小さいと、バッグ、収納棚、作業台、ショップ、スマホ、設定などのメニューを開いている間も帯を隠すので、使っている画面の邪魔になりません。クリックは常に帯を通り抜けます。"
+    },
+    "TimeControl.config.Display.OrderFinishTime": {
+      "en": "Show, under the clock at home, the game time your character's current order will be done, such as \"Current order done at 14:30\". Only the order being carried out counts, not the ones queued after it.",
+      "zh": "在安全屋的时钟下方显示角色当前行为完成的游戏时间，例如「当前行为完成于 14:30」。只计算正在执行的行为，不包括排在后面的。",
+      "text": "家で時計の下に、キャラクターの現在の行動が終わるゲーム内時刻を「現在の行動の完了予定 14:30」のように表示します。対象は今している行動だけで、その後にキューにある行動は含みません。"
+    },
+    "TimeControl.config.Display.NightCountdown": {
+      "en": "Show, under the clock at home, how much game time is left until night falls, such as \"Night in 3h 20m\". It shows during the day only.",
+      "zh": "在安全屋的时钟下方显示距离入夜还剩多少游戏时间，例如「距入夜 3小时20分钟」。只在白天显示。",
+      "text": "家で時計の下に、夜になるまでの残りのゲーム内時間を「夜まで 3時間 20分」のように表示します。昼の間だけ表示されます。"
+    },
+    "TimeControl.config.Display.WaveCountdown": {
+      "en": "Show, under the clock at home, how much game time is left until the next zombie wave, such as \"Wave in 1h 5m\". It counts the waves the game has planned for today and the wave a lure rig calls in.",
+      "zh": "在安全屋的时钟下方显示距离下一波尸潮还剩多少游戏时间，例如「距尸潮 1小时5分钟」。包括游戏为今天安排的尸潮和「引诱装置」引来的尸潮。",
+      "text": "家で時計の下に、次のゾンビウェーブまでの残りのゲーム内時間を「ウェーブまで 1時間 5分」のように表示します。ゲームが今日予定しているウェーブと、誘引装置が呼び寄せるウェーブが対象です。"
+    },
+    "TimeControl.config.Display.WaitButton": {
+      "en": "Show the Wait until button beside the speed buttons. It runs the game at top speed until morning, the alarm time, a brew or the queue being done, or a few hours later, then pauses.",
+      "zh": "在速度按钮旁显示「等到」按钮。它会以最快速度运行游戏，直到早上、闹钟时间、酿造或队列完成，或几小时后，然后暂停。",
+      "text": "速度ボタンの横に「待つ」ボタンを表示します。朝、アラームの時刻、醸造やキューの完了、または数時間後まで、ゲームを最も速い速度で進めてから一時停止します。"
+    },
+    "TimeControl.config.Expedition.TimeControlOnExpeditions": {
+      "en": "Let the pause key, the game's speed keys (1, 2, 3, 4 for pause and ` (~) for slow, by default), the SlowSpeeds and FastSpeeds speeds, the idle pause and the alert pauses work on expeditions. Pausing there also stops the exposure meter. Off leaves expeditions at the game's pace and hides the mod's speed buttons there. Turning it off during an expedition puts the speed back to normal.",
+      "zh": "外出探索时启用暂停键、游戏的速度键（默认 1、2、3，4 为暂停，` (~) 为慢速）、SlowSpeeds 和 FastSpeeds 的速度、空闲暂停和事件暂停。外出探索中暂停时，暴露值也会停止上涨。关闭则外出探索保持游戏原本的速度，也不显示本模组的速度按钮。在外出探索中关闭时，速度会恢复为正常速度。",
+      "text": "探索中も、一時停止キー、ゲームの速度キー(デフォルトは1、2、3、一時停止が4、低速が` (~))、SlowSpeedsとFastSpeedsの速度、行動がない時の一時停止、通知による一時停止を使えるようにします。探索中に一時停止すると、曝露ゲージも止まります。オフなら、探索はゲーム本来の速さで進み、このMODの速度ボタンも表示されません。探索中にオフにすると、速度は通常に戻ります。"
+    },
+    "TimeControl.config.FastButton.FastSpeeds": {
+      "en": "Extra speeds above the game's Fastest speed, as multiples of it, separated by commas, each from 1.1 to 10. Pressing the Fastest button or the 3 key while already at Fastest moves to the next one, and after the last one you're back at Fastest. Speeds are capped at 40x. Leave it empty to keep the game's Fastest button. Takes effect at the next game start, because the mod sets up the Fastest button as the game starts.",
+      "zh": "比游戏极速更快的额外速度，按极速的倍数填写，用逗号分隔，每个在 1.1 到 10 之间。已经在极速时再按极速按钮或 3 键，会换到下一档，最后一档之后回到极速。速度上限为 40 倍。留空则保留游戏原本的极速按钮。下次启动游戏时生效，因为本模组在游戏启动时设置极速按钮。",
+      "text": "ゲームの「最速」より速い追加の速度です。「最速」に対する倍率をカンマ区切りで書きます。それぞれ1.1から10まで。すでに「最速」の時に「最速」ボタンか3キーを押すと次の速度に移り、最後の速度の次は「最速」に戻ります。速度の上限は40倍です。空欄なら、ゲームの「最速」ボタンのままです。MODがゲームの起動時にこのボタンを設定するため、次にゲームを起動した時に反映されます。"
+    },
+    "TimeControl.config.Keys.PauseToggleKey": {
+      "en": "The key that pauses the game and, on the next press, brings back the speed you had. Works at home, before the disaster and on expeditions. The game uses Space for camera follow (centering the camera on your character), so while this is Space the mod moves camera follow to CenterCameraKey. A key the game uses for anything else does not pause. None turns it off. Takes effect at the next game start, because the mod moves the game's camera follow key as the game starts.",
+      "zh": "暂停游戏的按键，再按一次恢复之前的速度。在安全屋、灾前筹备和外出探索时都有效。游戏原本用 Space（空格键）做镜头跟随，所以这里设为 Space 时，本模组会把镜头跟随改到 CenterCameraKey 设置的键。如果这个键已被游戏用于其他功能，按下不会暂停。设为 None 则关闭。下次启动游戏时生效，因为本模组在游戏启动时调整游戏的镜头跟随键。",
+      "text": "ゲームを一時停止し、もう一度押すと元の速度に戻すキーです。家、災害前、探索中のどれでも動作します。ゲームはSpaceをカメラ追従(カメラをキャラクターに合わせる機能)に使っているので、この設定がSpaceの間、MODはカメラ追従をCenterCameraKeyに移します。ゲームが他の機能に使っているキーでは一時停止しません。Noneでオフになります。MODがゲームの起動時にカメラ追従のキーを移すため、次にゲームを起動した時に反映されます。"
+    },
+    "TimeControl.config.Keys.CenterCameraKey": {
+      "en": "The key for camera follow (centering the camera on your character) when PauseToggleKey is Space, which is the game's key for camera follow. The game does not use Y by default. Don't use G: the game uses G for Tend Garden, and Tend Garden stops working while camera follow is on it. A key you set for camera follow in the game's key settings still wins. None leaves camera follow with no key. Takes effect at the next game start, because the mod moves the game's camera follow key as the game starts.",
+      "zh": "当 PauseToggleKey 为 Space 时，镜头跟随（把镜头对准你的角色）改用的按键；Space 原本是游戏的镜头跟随键。游戏默认没有使用 Y 键。不要设为 G：游戏用 G 做「巡园」，镜头跟随占用 G 时「巡园」快捷键会失效。你在游戏「按键」设置里给镜头跟随设的键仍然优先。设为 None 则镜头跟随没有按键。下次启动游戏时生效，因为本模组在游戏启动时调整游戏的镜头跟随键。",
+      "text": "PauseToggleKeyがSpaceの時に、カメラ追従(カメラをキャラクターに合わせる機能)に使うキーです。Spaceは本来、ゲームのカメラ追従のキーです。Yは、デフォルトではゲームで使われていません。Gは使わないでください。ゲームはGを「庭の手入れ」に使っていて、カメラ追従をGにすると「庭の手入れ」が動かなくなります。ゲームのキー設定でカメラ追従に設定したキーがあれば、そちらが優先されます。Noneなら、カメラ追従のキーはなくなります。MODがゲームの起動時にカメラ追従のキーを移すため、次にゲームを起動した時に反映されます。"
+    },
+    "TimeControl.config.Keys.HoldFastKey": {
+      "en": "Hold this key to run the game at the fastest speed the mod has (the fastest FastSpeeds speed, or Fastest if FastSpeeds is empty). Letting go brings back the speed you had, and if the game was paused it pauses again. Works at home, before the disaster and on expeditions when TimeControlOnExpeditions is on, but not while your character sleeps. A key the game uses for anything else does nothing. None turns it off.",
+      "zh": "按住这个键时，游戏以本模组最快的速度运行（FastSpeeds 里最快的速度，FastSpeeds 留空时用极速）。松开后恢复之前的速度；如果之前是暂停的，会重新暂停。在安全屋、灾前筹备和外出探索（需开启 TimeControlOnExpeditions）时有效，角色睡觉时无效。如果这个键已被游戏用于其他功能，按住不会有作用。设为 None 则关闭。",
+      "text": "このキーを押している間、ゲームをMODで最も速い速度で進めます。FastSpeedsの中で最も速い速度で、FastSpeedsが空欄なら「最速」です。離すと元の速度に戻り、一時停止中だった場合はまた一時停止します。家、災害前、探索中(TimeControlOnExpeditionsがオンの時)に動作しますが、キャラクターが眠っている間は動作しません。ゲームが他の機能に使っているキーでは何も起きません。Noneでオフになります。"
+    },
+    "TimeControl.config.Keys.HoldSlowKey": {
+      "en": "Hold this key to run the game at the slowest SlowSpeeds speed. Letting go brings back the speed you had, and if the game was paused it pauses again. Does nothing while SlowSpeeds is empty. While both hold keys are down, HoldFastKey wins. Works where HoldFastKey does. A key the game uses for anything else does nothing. None turns it off.",
+      "zh": "按住这个键时，游戏以 SlowSpeeds 里最慢的速度运行。松开后恢复之前的速度；如果之前是暂停的，会重新暂停。SlowSpeeds 留空时无效。两个按住键同时按下时以 HoldFastKey 为准。生效范围与 HoldFastKey 相同。如果这个键已被游戏用于其他功能，按住不会有作用。设为 None 则关闭。",
+      "text": "このキーを押している間、ゲームをSlowSpeedsの中で最も遅い速度で進めます。離すと元の速度に戻り、一時停止中だった場合はまた一時停止します。SlowSpeedsが空欄なら何も起きません。両方のキーを同時に押している間は、HoldFastKeyが優先されます。HoldFastKeyと同じ場面で動作します。ゲームが他の機能に使っているキーでは何も起きません。Noneでオフになります。"
+    },
+    "TimeControl.config.Keys.SpeedKeys5To9": {
+      "en": "Custom speeds for the keys 5, 6, 7, 8 and 9, separated by commas in that order, each from 0.05 to 40 (for example 0.75,1.5,6). Leave a place empty to skip that key. Pressing the key runs the game at that speed, and also resumes a pause. The speed stays until you pick another, and pausing and resuming brings it back. Any other speed change, sleep included, ends it. Works where HoldFastKey does. The game keeps 5 to 9 for its quick actions, which it has switched off for now. If a game update turns them back on, a key set here does both. Empty turns them all off.",
+      "zh": "数字键 5、6、7、8、9 的自定义速度，按这个顺序用逗号分隔，每个在 0.05 到 40 之间（例如 0.75,1.5,6）。某个位置留空则跳过对应的键。按下该键时游戏以这个速度运行，暂停中按下也会恢复运行。这个速度会一直保持到你选别的速度，暂停后再恢复也会回到这个速度；任何其他速度变化（包括睡觉）都会取消它。生效范围与 HoldFastKey 相同。游戏把 5 到 9 留给「常用行为」，目前游戏已关闭这个功能；如果游戏更新后重新启用，这里设置的键会同时触发两者。留空则全部关闭。",
+      "text": "5、6、7、8、9キーに割り当てる速度です。この順番でカンマ区切りで書きます。それぞれ0.05から40まで(例：0.75,1.5,6)。空けておいた位置のキーは使われません。キーを押すとゲームがその速度で進み、一時停止も解除されます。速度は別の速度を選ぶまで続き、一時停止して再開しても同じ速度に戻ります。睡眠も含めて、他の理由で速度が変わると解除されます。HoldFastKeyと同じ場面で動作します。ゲームは5から9をクイックアクション用にしていますが、今はその機能を止めています。ゲームのアップデートで再び有効になると、ここで設定したキーは両方を実行します。空欄ならすべてオフになります。"
+    },
+    "TimeControl.config.Keys.GameHoldKeySpeed": {
+      "en": "How fast the game runs while you hold the game's hold-to-speed-up key (Shift by default), as a multiple of the game's Fastest speed, from 1 to 10. 1 keeps the game's speed-up, which runs at Fastest. Holding the key does nothing while the game already runs at that speed or faster. Speeds are capped at 40x.",
+      "zh": "按住游戏的「按住加速」键（默认 Shift）时的速度，按游戏极速的倍数填写，在 1 到 10 之间。1 保持游戏原本的加速，即极速。游戏已经以这个速度或更快运行时，按住无效。速度上限为 40 倍。",
+      "text": "押している間だけゲームが速くなるゲーム側の加速キー(デフォルトはShift)を押している時の速度です。ゲームの「最速」に対する倍率で、1から10まで。1ならゲーム本来の加速のままで、「最速」で進みます。ゲームがすでにその速度かそれより速ければ、キーを押しても何も起きません。速度の上限は40倍です。"
+    },
+    "TimeControl.config.Keys.SpeedWheel": {
+      "en": "Turn the mouse wheel over the speed buttons to step through every speed, slowest to fastest: the SlowSpeeds speeds, the game's speeds, the FastSpeeds speeds and the SpeedKeys5To9 speeds. Wheel up is faster. The camera does not zoom while you scroll over the buttons. Does nothing while paused.",
+      "zh": "在速度按钮上滚动鼠标滚轮，可以按从慢到快的顺序逐档切换所有速度：SlowSpeeds 的速度、游戏原本的速度、FastSpeeds 的速度和 SpeedKeys5To9 的速度。向上滚动加快。在按钮上滚动时镜头不会缩放。暂停时无效。",
+      "text": "速度ボタンの上でマウスホイールを回すと、すべての速度を遅い順に1段ずつ切り替えます。対象は、SlowSpeedsの速度、ゲームの速度、FastSpeedsの速度、SpeedKeys5To9の速度です。上に回すと速くなります。ボタンの上で回している間、カメラはズームしません。一時停止中は何も起きません。"
+    },
+    "TimeControl.config.Sleep.FastForwardSleep": {
+      "en": "Run sleep and naps at the fastest FastSpeeds speed (or at Fastest if FastSpeeds is empty), instead of the game's sleep speed-up. A speed you pick while asleep is kept until you wake. Off keeps the game's sleep speed-up. Takes effect at the next game start, because the mod takes over the game's sleep speed-up as the game starts.",
+      "zh": "睡觉和打盹时以 FastSpeeds 里最快的速度运行（FastSpeeds 留空时用极速），代替游戏原本的睡眠加速。睡着时你选的速度会一直保持到醒来。关闭则保留游戏原本的睡眠加速。下次启动游戏时生效，因为本模组在游戏启动时接管游戏的睡眠加速。",
+      "text": "睡眠と仮眠を、ゲームの睡眠時の加速の代わりに、FastSpeedsの中で最も速い速度で進めます。FastSpeedsが空欄なら「最速」です。眠っている間に選んだ速度は、起きるまで続きます。オフなら、ゲームの睡眠時の加速のままです。MODがゲームの起動時に睡眠時の加速を引き継ぐため、次にゲームを起動した時に反映されます。"
+    },
+    "TimeControl.config.Sleep.PauseOnWake": {
+      "en": "Pause the game when your character wakes from sleep or a nap, however it ends. Your next order or the pause key (Space by default) brings back the speed you had before the sleep.",
+      "zh": "角色从睡觉或打盹中醒来时暂停游戏，不管是怎么醒的。下达下一个指令或按暂停键（默认 Space）会恢复睡前的速度。",
+      "text": "キャラクターが睡眠や仮眠から起きると、起き方に関係なくゲームを一時停止します。次の行動を指示するか、一時停止キー(デフォルトはSpace)を押すと、眠る前の速度に戻ります。"
+    },
+    "TimeControl.config.Sleep.WakeAtHour": {
+      "en": "A time of day on a 24-hour clock, such as 6 or 6:30, at which your character wakes from sleep if the game has not woken them yet. It can wake your character early, but it can't make a sleep longer. Naps are never cut short. Leave it empty to let the game wake your character. If your character slept at least 3 hours, they still get Vim and Vigor when they wake.",
+      "zh": "一天中的某个时间（24 小时制），例如 6 或 6:30，如果角色到这个时间还在睡觉，就把角色叫醒。它只能让睡觉提前结束，不会让睡觉变长。打盹不会被打断。留空则由游戏决定何时醒来。如果角色已经睡了至少 3 小时，醒来时仍会获得「神清气爽」。",
+      "text": "ゲームがまだキャラクターを起こしていない場合に、睡眠から起こす時刻です。6や6:30のように24時間表記で書きます。早く起こすことはできますが、睡眠を長くすることはできません。仮眠が途中で打ち切られることはありません。空欄なら、起きる時間はゲームに任せます。3時間以上眠っていれば、起きた時に「元気いっぱい」も得られます。"
+    },
+    "TimeControl.config.Sleep.WakeOnAlert": {
+      "en": "Wake your character from sleep when an alert switched on under Alerts pauses the game, such as a zombie wave or an emergency, and keep the game paused once they are up. Off lets a sleeping character sleep through alerts. Naps are never cut short. If your character slept at least 3 hours, they still get Vim and Vigor when they wake.",
+      "zh": "当 Alerts 中开启的事件（例如尸潮或危机）让游戏暂停时，把正在睡觉的角色叫醒，并在角色起身后保持暂停。关闭则角色睡觉时会睡过这些事件。打盹不会被打断。如果角色已经睡了至少 3 小时，醒来时仍会获得「神清气爽」。",
+      "text": "ゾンビウェーブや危機など、Alertsでオンにした通知がゲームを一時停止した時に、眠っているキャラクターを起こし、起きた後も一時停止を続けます。オフなら、通知があってもキャラクターは眠り続けます。仮眠が途中で打ち切られることはありません。3時間以上眠っていれば、起きた時に「元気いっぱい」も得られます。"
+    },
+    "TimeControl.config.SlowButton.SlowSpeeds": {
+      "en": "Extra slower speeds for the Slow button and the ` (~) key, separated by commas, each from 0.05 to 0.95. The first press is the game's slow speed. Press slow again to step through these speeds, and after the last one you're back at the game's slow speed. Leave it empty to keep only the game's slow. Takes effect at the next game start, because the mod sets up the slow button as the game starts.",
+      "zh": "慢速按钮和 ` (~) 键额外的更慢速度，用逗号分隔，每个在 0.05 到 0.95 之间。第一次按是游戏原本的慢速；已经在慢速时再按一次，会依次换到这些速度，最后一个之后回到游戏原本的慢速。留空则只保留游戏原本的慢速。下次启动游戏时生效，因为本模组在游戏启动时设置慢速按钮。",
+      "text": "「低速」ボタンと` (~)キーに追加する、さらに遅い速度です。カンマ区切りで書きます。それぞれ0.05から0.95まで。1回目に押すとゲームの低速になります。もう一度押すとこれらの速度に順に移り、最後の速度の次はゲームの低速に戻ります。空欄なら、ゲームの低速だけを使います。MODがゲームの起動時に「低速」ボタンを設定するため、次にゲームを起動した時に反映されます。"
+    }
+  }
+}
