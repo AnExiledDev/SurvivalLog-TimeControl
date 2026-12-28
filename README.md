@@ -99,7 +99,7 @@ Works in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanes
 
 ## Requirements
 
-- Survival Log 1.2.24806. A game update can break the mod until it is updated.
+- Survival Log 1.2.25264. A game update can break the mod until it is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.22.0 or newer. Time Control does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and keeps the speed and pause keys from doing anything while you type in another mod's window.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -124,11 +124,13 @@ Settings live in `BepInEx\config\com.dev.survivallog.timecontrol.cfg`, created t
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for a line starting `===== Time Control 0.11.11 started`. It says whether sleep fast-forward and expeditions are on, and the line after it lists the other features. That line is written again when a setting changes on the Mods screen. The next lines say which game hooks are in place and what the game's pause key is. A line starting `could not hook` names a feature that will not work.
+Check `BepInEx\LogOutput.log` for a line starting `===== Time Control 0.11.12 started`. It says whether sleep fast-forward and expeditions are on, and the line after it lists the other features. That line is written again when a setting changes on the Mods screen. The next lines say which game hooks are in place and what the game's pause key is. A line starting `could not hook` names a feature that will not work.
 
 The same lines, plus every idle pause, alert pause, sleep and wake, are in `BepInEx\time-control.log`, which survives restarts. Past 1 MB it is moved to `time-control.log.1` and a new one starts.
 
 If `Space` does not pause, look in the log for a line saying it is bound to one of the game's actions, and rebind that action in the game's key settings or pick another `PauseToggleKey`.
+
+If the screen freezes and no key works, wait 10 seconds and press `Space`. When the game has stopped time with no menu, story or choice open, that starts it again. A line starting `menu: the game has held time` in `BepInEx\LogOutput.log` says where the game stopped it. Please send that log with your report.
 
 ## Changelog
 

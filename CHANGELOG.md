@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.12
+
+- If the game stops time and the screen stays frozen with no menu, story or choice open, the pause key (`Space` by default) now starts it again. Before, the game ignored every key and the only way out was to quit. This works once the game has been frozen for 10 seconds.
+- When the game keeps time stopped for 30 seconds with nothing on screen, `BepInEx\LogOutput.log` now says where it was stopped. If your game ever looks stuck, send that log with your report.
+- Made for Survival Log 1.2.25264.
+
 ## 0.11.11
 
 - Now in Korean, Japanese, Russian and French too. These are machine translations. They need Exiled's Toolkit 0.47.0 or later.

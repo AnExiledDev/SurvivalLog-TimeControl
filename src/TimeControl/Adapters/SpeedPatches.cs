@@ -73,6 +73,7 @@ internal static partial class SpeedPatches
     private static bool _wasPauseRefused;
     private static bool _isExpeditionOn;
     private static bool _isNormalMode;
+    private static bool _isInputOff;
     private static bool _areKeysSetUp;
     private static bool _hasLoggedPauseKeyIgnored;
     private static bool _hasLoggedPauseKeyTaken;
@@ -97,6 +98,9 @@ internal static partial class SpeedPatches
     /// keys. False until the key hook has run, so nothing that depends on it shows before the game's mode is known.
     /// </summary>
     public static bool IsNormalMode => _isNormalMode;
+
+    /// <summary>Whether the game had the player's input turned off on the last frame it handled keys, as it does in a scene it plays.</summary>
+    public static bool IsInputOff => _isInputOff;
 
     /// <summary>Called on the main thread after each change of TimeControlOnExpeditions.</summary>
     public static void UseExpedition(bool isOn) => _isExpeditionOn = isOn;
@@ -477,16 +481,21 @@ internal static partial class SpeedPatches
         }
     }
 
-    /// <summary>Read every frame, before any key is checked, so the speed buttons know the mode even when no key is pressed.</summary>
+    /// <summary>
+    /// Read every frame, before any key is checked, so the speed buttons know the mode even when no key is pressed, and
+    /// the report on a long freeze can say whether input was off.
+    /// </summary>
     private static void RememberGameMode(HotKeyManager keys)
     {
         try
         {
             _isNormalMode = keys._gameMode == GameMode.Default;
+            _isInputOff = keys._isInputDisabled;
         }
         catch (Exception ex)
         {
             _isNormalMode = false;
+            _isInputOff = false;
             Fail("reading the game's mode", ex);
         }
     }
@@ -496,6 +505,9 @@ internal static partial class SpeedPatches
     /// <returns>Whether the press was taken as a pause key press.</returns>
     private static bool TogglePause(HotKeyManager keys, GameTimeManager time, bool isAfterDisaster, GameTimer timer)
     {
+        if (keys._isTimePaused && IsPlayerAtTheKeys(keys, timer) && SpeedKeys.IsPauseKeyLive(isAfterDisaster, timer) &&
+            GameFreeze.TryLiftOnPauseKey(keys._isInputDisabled)) return true;
+
         if (!AreKeysForTheGame(keys, timer) || !SpeedKeys.IsPauseKeyLive(isAfterDisaster, timer))
         {
             LogOnce(ref _hasLoggedPauseKeyIgnored,
@@ -599,9 +611,13 @@ internal static partial class SpeedPatches
     /// expedition runs in the game's exploration mode, which the mod accepts too.
     /// </summary>
     private static bool AreKeysForTheGame(HotKeyManager keys, GameTimer timer) =>
-        SpeedKeys.IsModeForKeys(keys._gameMode == GameMode.Default, timer) &&
+        IsPlayerAtTheKeys(keys, timer) &&
         !keys._isTimePaused &&
-        !keys._isInputDisabled &&
+        !keys._isInputDisabled;
+
+    /// <summary>The game is in a mode for the speed keys and the player is not typing or rebinding a key.</summary>
+    private static bool IsPlayerAtTheKeys(HotKeyManager keys, GameTimer timer) =>
+        SpeedKeys.IsModeForKeys(keys._gameMode == GameMode.Default, timer) &&
         !keys._isTextInputActive &&
         !IsRebindingAKey(keys) &&
         !HotKeyManager.IsUGUIInputFocused() &&

@@ -18,10 +18,12 @@ namespace TimeControl.Adapters;
 internal static class GameFreeze
 {
     private const int MaxLoggedFailures = 3;
+    private const int StackLines = 6;
 
     private static Il2CppSystem.Type[]? _playerMenus;
     private static Il2CppSystem.Type[]? _heldScreens;
     private static MenuFreeze _state = MenuFreeze.Start;
+    private static bool _hasToldOfKeyRefusal;
     private static int _failures;
 
     /// <summary>Forgets the freeze it was watching, for a timer the mod leaves at the game's pace.</summary>
@@ -56,6 +58,10 @@ internal static class GameFreeze
 
             _state = step.State;
 
+            if (_state is MenuFreeze.Running) _hasToldOfKeyRefusal = false;
+
+            if (step.Reports) Report(world);
+
             if (!step.Lifts) return;
 
             world.OnResume();
@@ -64,10 +70,99 @@ internal static class GameFreeze
         catch (Exception ex)
         {
             _state = MenuFreeze.Start;
-            _failures++;
-
-            if (_failures <= MaxLoggedFailures) ClockTicker.LogFileOnly($"menu: failed reading the game's freeze (logged {_failures} of {MaxLoggedFailures}): {ex}");
+            Fail(ex);
         }
+    }
+
+    /// <summary>
+    /// Called when the pause key is pressed while the game has time frozen, where it ignores every key. Lifts a freeze
+    /// of the game's that has lasted <see cref="MenuFreeze.StuckSeconds"/> with nothing holding it, so the player
+    /// always has a way out. A refusal is logged once a freeze, with what holds it.
+    /// </summary>
+    /// <returns>Whether the freeze was lifted.</returns>
+    public static bool TryLiftOnPauseKey(bool isInputOff)
+    {
+        try
+        {
+            if (_state is not MenuFreeze.Games games || GameSingleton.Existing<BattleLogicWorld>() is not { IsPause: true } world) return false;
+
+            var holds = ReadHolds(world, isInputOff);
+
+            if (!MenuFreeze.CanLiftOnKey(_state, holds))
+            {
+                if (!_hasToldOfKeyRefusal) ClockTicker.LogFileOnly($"menu: pause key pressed while the game held time for {games.Age:0}s, left it alone: {Describe(holds)}");
+                _hasToldOfKeyRefusal = true;
+
+                return false;
+            }
+
+            world.OnResume();
+            _state = MenuFreeze.Start;
+            ClockTicker.Log($"menu: the game held time for {games.Age:0}s with nothing on screen holding it, the pause key lifted it. It was stopped by: {PauseStack(world)}");
+
+            return true;
+        }
+        catch (Exception ex)
+        {
+            Fail(ex);
+
+            return false;
+        }
+    }
+
+    /// <summary>Says once what holds a long freeze of the game's, so a stuck game can be traced from the log.</summary>
+    private static void Report(BattleLogicWorld world)
+    {
+        try
+        {
+            var holds = ReadHolds(world, SpeedPatches.IsInputOff);
+            var line = $"menu: the game has held time for {MenuFreeze.ReportSeconds:0}s: {Describe(holds)}; normal mode {SpeedPatches.IsNormalMode}; stopped by: {PauseStack(world)}";
+
+            // A freeze nothing holds may be stuck, so it goes to the game's log too; a screen held open is only noted.
+            if (holds.IsAny) ClockTicker.LogFileOnly(line);
+            else ClockTicker.Log(line + ". If the game looks stuck, the pause key lifts it");
+        }
+        catch (Exception ex)
+        {
+            Fail(ex);
+        }
+    }
+
+    private static FreezeHolds ReadHolds(BattleLogicWorld world, bool isInputOff)
+    {
+        var ui = GameSingleton.Existing<ReduxUISystem>();
+
+        // Without the game's list of screens none can be ruled out, so a missing list counts as a held screen.
+        return new FreezeHolds(
+            ui != null && IsAnyActive(ui, _playerMenus ??= PlayerMenus()),
+            ui == null || IsAnyActive(ui, _heldScreens ??= HeldScreens()),
+            world._userUIPauseHolds,
+            world.IsInLegitPauseModal(),
+            world._disableResponseActive,
+            isInputOff);
+    }
+
+    private static string Describe(FreezeHolds holds) =>
+        $"player menu {holds.IsPlayerMenuOpen}, held screen {holds.IsHeldScreenOpen}, menu holds {holds.MenuHolds}, " +
+        $"game waiting {holds.IsGameWaiting}, map jump {holds.IsMapJump}, input off {holds.IsInputOff}";
+
+    /// <summary>The first lines of where the game last stopped time, which the game keeps on every stop.</summary>
+    private static string PauseStack(BattleLogicWorld world)
+    {
+        var stack = world._lastPauseStack;
+
+        if (string.IsNullOrWhiteSpace(stack)) return "(not recorded)";
+
+        var lines = stack.Split('\n', StackLines + 1, StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+
+        return string.Join(" < ", lines, 0, Math.Min(lines.Length, StackLines));
+    }
+
+    private static void Fail(Exception ex)
+    {
+        _failures++;
+
+        if (_failures <= MaxLoggedFailures) ClockTicker.LogFileOnly($"menu: failed reading the game's freeze (logged {_failures} of {MaxLoggedFailures}): {ex}");
     }
 
     public static bool IsAnyActive(ReduxUISystem ui, Il2CppSystem.Type[] types)
