@@ -18,7 +18,6 @@ namespace TimeControl.Adapters;
 internal static class GameFreeze
 {
     private const int MaxLoggedFailures = 3;
-    private const int StackLines = 6;
 
     private static Il2CppSystem.Type[]? _playerMenus;
     private static Il2CppSystem.Type[]? _heldScreens;
@@ -98,7 +97,7 @@ internal static class GameFreeze
 
             world.OnResume();
             _state = MenuFreeze.Start;
-            ClockTicker.Log($"menu: the game held time for {games.Age:0}s with nothing on screen holding it, the pause key lifted it. It was stopped by: {PauseStack(world)}");
+            ClockTicker.Log($"menu: the game held time for {games.Age:0}s with nothing on screen holding it, the pause key lifted it. It was stopped by: {world.DescribeLastPause()}");
 
             return true;
         }
@@ -116,7 +115,7 @@ internal static class GameFreeze
         try
         {
             var holds = ReadHolds(world, SpeedPatches.IsInputOff);
-            var line = $"menu: the game has held time for {MenuFreeze.ReportSeconds:0}s: {Describe(holds)}; normal mode {SpeedPatches.IsNormalMode}; stopped by: {PauseStack(world)}";
+            var line = $"menu: the game has held time for {MenuFreeze.ReportSeconds:0}s: {Describe(holds)}; normal mode {SpeedPatches.IsNormalMode}; stopped by: {world.DescribeLastPause()}";
 
             // A freeze nothing holds may be stuck, so it goes to the game's log too; a screen held open is only noted.
             if (holds.IsAny) ClockTicker.LogFileOnly(line);
@@ -145,18 +144,6 @@ internal static class GameFreeze
     private static string Describe(FreezeHolds holds) =>
         $"player menu {holds.IsPlayerMenuOpen}, held screen {holds.IsHeldScreenOpen}, menu holds {holds.MenuHolds}, " +
         $"game waiting {holds.IsGameWaiting}, map jump {holds.IsMapJump}, input off {holds.IsInputOff}";
-
-    /// <summary>The first lines of where the game last stopped time, which the game keeps on every stop.</summary>
-    private static string PauseStack(BattleLogicWorld world)
-    {
-        var stack = world._lastPauseStack;
-
-        if (string.IsNullOrWhiteSpace(stack)) return "(not recorded)";
-
-        var lines = stack.Split('\n', StackLines + 1, StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
-
-        return string.Join(" < ", lines, 0, Math.Min(lines.Length, StackLines));
-    }
 
     private static void Fail(Exception ex)
     {

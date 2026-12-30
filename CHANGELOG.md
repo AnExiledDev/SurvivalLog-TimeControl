@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.13
+
+- Works with Survival Log 1.3.26018. The part of the mod that frees a stuck game with the pause key didn't work right on that version.
+- Made for Survival Log 1.3.26018.
+
 ## 0.11.12
 
 - If the game stops time and the screen stays frozen with no menu, story or choice open, the pause key (`Space` by default) now starts it again. Before, the game ignored every key and the only way out was to quit. This works once the game has been frozen for 10 seconds.
