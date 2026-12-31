@@ -95,7 +95,7 @@ Alerts pause only where the idle pause can: at home, in the countdown before the
 - On a Relaxed Night the game stops time and allows only normal speed and pause until your character goes to sleep. The mod's slow, fast and custom speeds wait until then, and a resume goes back to normal speed. A wait from the Wait until menu does not move either, since the clock is stopped.
 - A line in the log reading `speed change reached N time managers in one frame (expected 1)` means old copies of the game world are still reacting to the game's events, so one trade or one order can happen several times. Restart the game if you see it. `speed change reached 1 time manager, as it should` after your first use of the speed buttons is normal.
 
-Works in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting. The pause badge and the speed buttons follow the game's language and switch when you switch it, and every config setting is explained in English and Simplified Chinese. The log stays in English.
+Works in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting. The pause badge and the speed buttons follow the game's language and switch when you switch it, and every config setting is explained in English and Simplified Chinese. The log stays in English.
 
 ## Requirements
 
@@ -124,7 +124,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.timecontrol.cfg`, created t
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for a line starting `===== Time Control 0.11.13 started`. It says whether sleep fast-forward and expeditions are on, and the line after it lists the other features. That line is written again when a setting changes on the Mods screen. The next lines say which game hooks are in place and what the game's pause key is. A line starting `could not hook` names a feature that will not work.
+Check `BepInEx\LogOutput.log` for a line starting `===== Time Control 0.11.14 started`. It says whether sleep fast-forward and expeditions are on, and the line after it lists the other features. That line is written again when a setting changes on the Mods screen. The next lines say which game hooks are in place and what the game's pause key is. A line starting `could not hook` names a feature that will not work.
 
 The same lines, plus every idle pause, alert pause, sleep and wake, are in `BepInEx\time-control.log`, which survives restarts. Past 1 MB it is moved to `time-control.log.1` and a new one starts.
 

@@ -1,8 +1,9 @@
 # Changelog
 
-## 0.11.13
+## 0.11.14
 
 - Works with Survival Log 1.3.26018. The part of the mod that frees a stuck game with the pause key didn't work right on that version.
+- Now in Spanish too. This is a machine translation. For Spanish you need Exiled's Toolkit 0.53.1 or later.
 - Made for Survival Log 1.3.26018.
 
 ## 0.11.12
